@@ -49,3 +49,4 @@ MIT License
 ## 项目地址
 
 https://github.com/ckycen/mineralworld
+https://www.curseforge.com/minecraft/mc-mods/mineralworld
